@@ -1,0 +1,39 @@
+program,baskets,layer,public_by,effective,active,event,source
+301,301_EV|301_other,duty,2018-06-20,2018-07-06,1,China List 1 additional duty,https://www.govinfo.gov/content/pkg/FR-2018-06-20/html/2018-13248.htm
+301,301_EV,duty,2024-09-18,2024-09-27,1,Electric vehicle duty increases to 100 percent,https://ustr.gov/sites/default/files/89%20FR%2076581%20%28September%2018%2C%202024%29.pdf
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,ordinary tariff,2018-05-31,2018-06-01,1,Country exemptions end,https://www.govinfo.gov/content/pkg/FR-2018-06-05/pdf/2018-12137.pdf
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,ordinary tariff,2019-05-19,2019-05-20,0,Country exemptions restored,https://www.govinfo.gov/content/pkg/FR-2019-05-23/pdf/2019-10999.pdf
+232,CA_al760110,ordinary tariff,2020-08-06,2020-08-16,1,Canadian unwrought non-alloyed tariff restored,https://www.govinfo.gov/content/pkg/STATUTE-134/pdf/STATUTE-134-Pg5313.pdf
+232,CA_al760110,ordinary tariff,2020-09-15,2020-09-01,0,Canadian non-alloyed tariff reversed retroactively,https://ustr.gov/about-us/policy-offices/press-office/press-releases/2020/september/ustr-statement-canadian-aluminum
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,reporting,2023-02-24,,,Smelt and cast reporting announced,https://content.govdelivery.com/accounts/USDHSCBP/bulletins/351f06e
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,reporting,2023-03-30,2023-05-10,1,Reporting implementation delayed to May,https://content.govdelivery.com/accounts/USDHSCBP/bulletins/351f06e
+232,MX_al760110|MX_alother,certificate,2024-07-10,2024-07-10,1,Mexican certificate and smelt condition,https://www.govinfo.gov/content/pkg/FR-2024-07-15/pdf/FR-2024-07-15.pdf
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,ordinary tariff,2025-02-10,2025-03-12,1,Country exemptions superseded by 25 percent tariff,https://www.govinfo.gov/content/pkg/FR-2025-02-18/html/2025-02832.htm
+232,MX_al760110|MX_alother,certificate,2025-02-10,2025-03-12,0,Mexican certificate exemption route ends,https://www.govinfo.gov/content/pkg/FR-2025-02-18/html/2025-02832.htm
+232,CA_al760110|CA_alother|MX_al760110|MX_alother,ordinary tariff,2025-06-03,2025-06-04,1,Ordinary tariff raised to 50 percent,https://www.help.cbp.gov/s/article/Article-1134?language=es
+232,CA_steel|MX_steel,duty,2018-05-31,2018-06-01,1,Steel duty begins,https://www.govinfo.gov/content/pkg/FR-2018-06-05/pdf/2018-12140.pdf
+232,CA_steel|MX_steel,duty,2019-05-19,2019-05-20,0,Steel duty exemptions restored,https://www.govinfo.gov/content/pkg/FR-2019-05-23/pdf/FR-2019-05-23.pdf
+232,MX_steel,melt and pour,2024-07-10,2024-07-10,1,Melt and pour origin condition,https://www.govinfo.gov/content/pkg/FR-2024-07-15/pdf/2024-15641.pdf
+232,CA_steel|MX_steel,melt and pour reporting,2024-11-21,2024-11-21,1,Steel melt and pour reporting,https://content.govdelivery.com/accounts/USDHSCBP/bulletins/3baf074
+232,MX_steel,melt and pour,2025-02-10,2025-03-12,0,Conditional exemption ends,https://www.govinfo.gov/content/pkg/FR-2025-02-18/html/2025-02833.htm
+232,CA_steel|MX_steel,duty,2025-02-10,2025-03-12,1,General steel duty restored,https://www.govinfo.gov/content/pkg/FR-2025-02-18/html/2025-02833.htm
+232,CA_steel|MX_steel,duty,2025-06-03,2025-06-04,1,Steel duty raised to 50 percent,https://www.whitehouse.gov/presidential-actions/2025/06/adjusting-imports-of-aluminum-and-steel-into-the-united-states/
+Reciprocal,VN_shirts,duty,2025-04-02,2025-04-05,1,Base rate begins,https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/
+Reciprocal,VN_shirts,duty,2025-04-02,2025-04-09,1,Vietnam rate rises to 46 percent,https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/
+Reciprocal,VN_shirts,duty,2025-04-09,2025-04-10,1,Higher rate paused at 10 percent,https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/
+Reciprocal,VN_shirts,duty,2025-07-07,2025-07-07,1,Pause extended,https://www.whitehouse.gov/presidential-actions/2025/07/extending-the-modification-of-the-reciprocal-tariff-rates/
+Reciprocal,VN_shirts,duty,2025-07-31,2025-08-07,1,Vietnam rate becomes 20 percent,https://www.whitehouse.gov/wp-content/uploads/2025/07/eo-14326.pdf
+USMCA,CA_vehicles|MX_vehicles,RVC,2020-07-01,2020-07-01,1,Standard passenger vehicle regional value threshold 66%,https://ustr.gov/sites/default/files/files/agreements/usmca/UniformROO.pdf
+USMCA,CA_vehicles|MX_vehicles,RVC,2020-07-01,2021-07-01,1,Standard passenger vehicle regional value threshold 69%,https://ustr.gov/sites/default/files/files/agreements/usmca/UniformROO.pdf
+USMCA,CA_vehicles|MX_vehicles,RVC,2020-07-01,2022-07-01,1,Standard passenger vehicle regional value threshold 72%,https://ustr.gov/sites/default/files/files/agreements/usmca/UniformROO.pdf
+USMCA,CA_vehicles|MX_vehicles,RVC,2020-07-01,2023-07-01,1,Standard passenger vehicle regional value threshold 75%,https://ustr.gov/sites/default/files/files/agreements/usmca/UniformROO.pdf
+Brexit,GB,customs,2021-01-01,2021-01-01,1,Customs declarations incl. deferred filing,https://www.gov.uk/government/publications/the-customs-importation-miscellaneous-provisions-and-amendment-eu-exit-regulations-2021
+Brexit,GB,customs,2022-01-01,2022-01-01,1,Full declarations at border for most EU imports,https://assets.publishing.service.gov.uk/media/61c19a8ee90e070445fd791f/Changes_coming_into_force_on_1_January_2022_for_imports_from_the_EU__except_Ireland__to_Great_Britain__December_2021_.pdf
+Brexit,GB,SPS certification for covered EU goods,2023-08-29,2024-01-31,1,SPS certification for covered EU goods,https://www.gov.uk/government/publications/the-border-target-operating-model-august-2023/the-border-target-operating-model-august-2023
+Brexit,GB,SPS checks for covered EU goods,2023-08-29,2024-04-30,1,SPS checks for covered EU goods,https://www.gov.uk/government/publications/the-border-target-operating-model-august-2023/the-border-target-operating-model-august-2023
+Brexit,GB,Entry summary declarations,2025-01-31,2025-01-31,1,Entry summary declarations,https://www.gov.uk/guidance/safety-and-security-declarations/what-safety-and-security-declarations-are-and-why-we-have-them
+Sanctions/export,RU,energy ban,2022-03-08,2022-03-08,1,Russian energy import ban with wind-down,https://www.govinfo.gov/content/pkg/FR-2022-03-10/html/2022-05232.htm
+Sanctions/export,CN,advanced computing,2022-10-07,2022-10-21,1,Advanced computing export controls for China,https://www.govinfo.gov/content/pkg/FR-2022-10-13/html/2022-21658.htm
+Sanctions/export,CN,advanced computing,2023-10-17,2023-11-17,1,Advanced computing controls revised,https://www.bis.gov/media/documents/2023.10.17-bis-press-release-acs-sme-rules-final-js.pdf
+AD/CVD,plywood,paired orders,2018-01-04,2018-01-04,1,China hardwood plywood AD and CVD orders,https://www.govinfo.gov/content/pkg/FR-2018-01-04/pdf/FR-2018-01-04.pdf
+AD/CVD,plywood,paired orders,2023-06-06,2023-06-06,1,Sunset review continues both orders,https://public-inspection.federalregister.gov/2023-12028.pdf

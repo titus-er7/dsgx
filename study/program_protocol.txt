@@ -1,0 +1,39 @@
+Seven-program forecast comparison
+Decision rules fixed before scoring this extension. This is a retrospective
+simulation. Program examples were chosen with hindsight. These are selected
+provisions, not a census of changes in the seven programs.
+
+Forecast at the start of each DSGX fiscal quarter. Use prior calendar month's
+Philadelphia Fed real U.S. imports vintage, latest available observation versus
+the same quarter a year earlier in that same vintage. Includes goods and
+services; measures U.S. imports, not worldwide freight. Fit expanding-window
+OLS with an intercept and this common predictor. No other regressors, lag
+search, scaling fit across the sample, or model selection. Target is the
+reported contribution from new/existing customers divided by prior comparable
+services revenue, in percent. Separately attributed acquisition and FX growth
+are excluded by construction; this is a management bridge, not a constant-
+currency restatement. No separate common FX or acquisition covariate.
+Allow at least 12 training outcomes. Withhold each outcome until the end of the
+calendar month in its dated company report URL; always exclude the immediately
+preceding fiscal quarter. Score every eligible forecast through 1 February 2026
+(the ledger cutoff is 31 January 2026). Primary metric MAE; secondary RMSE and
+paired quarter wins. Errors in growth percentage points.
+
+Each event changes a distinct duty, rule or administrative requirement.
+Flow counts the prior quarter's implemented changes, including extensions and
+reversals, at the later of public-by and effective dates; stand-alone notices
+with no effective date enter on public-by. A preannounced phase counts when
+implemented. Stock counts distinct active layers at the forecast eve. A rate
+increase updates the same layer and adds flow but does not increase stock.
+Public-by may be deliberately conservative where the first announcement was
+not dated. Flow therefore proxies update workload, including phased changes,
+rather than surprise news. Multiple layers may cover the same products.
+
+For the four import-mapped programs each group weight equals half its share
+of positive 2017 HTS10-origin cells plus half its share of 2017 imports for
+consumption dollars WITHIN that program. Sources and gross basket values are
+included. Cross-program weighting is equal (100/7 points per full-basket
+layer); index points do not measure global affected dollars. For Brexit and
+AD/CVD a selected layer has unit weight; for sanctions/export each of two
+jurisdictions has half weight. These are proxies without dollar weights.
+No post-forecast import values, estimated take-up or tariff collections.

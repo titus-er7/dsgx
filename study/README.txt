@@ -29,3 +29,31 @@ weighted_actions.csv identifies dates, scope, weights and sources for each
 provision. flow_stock_quarters.csv contains 42 fiscal quarters. Stock coverage
 dollars count distinct cells; dollar-layers count a cell once per active duty
 or filing requirement. flow_stock_estimates.csv includes alternative lags.
+
+Seven-program comparison (December 3, 2026)
+Run python3 program_forecasts.py (NumPy), then python3 report.py from study/.
+The compact extracts are supplied. See program_protocol.txt for scoring and
+timing conventions. program_events.csv contains dated source citations;
+program_basket.csv contains the fixed 2017 import basket by line;
+program_import_vintages.csv preserves the two observations used at each origin.
+program_quarters.csv gives each program's contribution to the aggregate.
+program_panel.csv, program_fits.csv, program_predictions.csv and
+program_scores.csv contain the as-of panel, coefficients, forecasts and scores.
+To regenerate the input extracts, use program_inputs.py (openpyxl) with
+the Census ZIP, the Fed workbook and the plain text of Annex A from the
+June 20, 2018 Federal Register notice (space-separated HTS columns).
+https://www.census.gov/trade/downloads/2017/Merch/im_m/IMDB1712.ZIP
+https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/rimpMvQd.xlsx
+https://www.govinfo.gov/content/pkg/FR-2018-06-20/pdf/2018-13248.pdf
+
+Distributed lags and forecasting benchmarks
+Run python3 lag_benchmarks.py (NumPy) after program_forecasts.py; then run
+python3 report.py. The index ledger and quarter-start evaluation dates are
+fixed. lag_panel.csv measures each implementation quarter's flow in units of
+10 points. L1 is the fiscal quarter before the target. The delayed regressor
+adds L2 through L6. lag_estimates.csv contains grouped, trend-adjusted and
+unrestricted fits. lag_scores.csv and lag_predictions.csv contain expanding
+window forecasts and matched results. product_attribution.csv describes the
+reporting window and source for management's named growth drivers.
+analyst_snapshots.csv records dated publications; analyst_comparison.csv scores
+reported services dollar forecasts on the separate publication-date basis.
